@@ -18,6 +18,18 @@ We build **AI tools, the Ayra AI assistant, and free, open-source alternatives t
 
 [**Ayra**](https://vynoriq.com/ayra) is an AI companion for Windows. She talks in **Urdu and English**, remembers you, starts conversations on her own, and runs your PC by voice: apps, files, websites, reminders. She can also work **offline** with a private brain on your own computer. Also [on your phone](https://vynoriq.com/ayra-android.php).
 
+## 🖥️ Desktop software for construction teams: [vynoriq.com/software](https://vynoriq.com/software/)
+
+Offline Windows apps for planners, quantity surveyors and document controllers. Free editions for everyone; Pro is a one-time licence, never a subscription. No internet needed, and your project files never leave your PC.
+
+| App | What it does | Status |
+| --- | --- | --- |
+| **[Planner Pro](https://vynoriq.com/planner-pro/)** | Open an XER or MS Project XML schedule, edit activities and logic, and save it back. Gantt, WBS, baselines, health check, S-curve and update compare. | ✅ Available now |
+| **[Commercial](https://vynoriq.com/software/)** | BOQ import, interim payment applications, variations, claim deadlines and the final account. | Coming soon |
+| **[DocControl](https://vynoriq.com/software/)** | Master document register, numbering checks, transmittals, comment sheets and CDE reconcile. | Coming soon |
+
+<p align="center"><a href="https://vynoriq.com/planner-pro/"><img src="assets/planner-pro.webp" alt="Vynoriq Planner Pro: Gantt view of a demo schedule" width="85%"></a></p>
+
 ## 🧰 43 free tools: [vynoriq.com/tools](https://vynoriq.com/tools/)
 
 No sign-up, no watermark, no paid plan, and nothing is uploaded.
